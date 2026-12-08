@@ -1,63 +1,63 @@
 {
   "fx": {
-    "price": 1323.47,
-    "change": 0.8358095238095258,
+    "price": 1320.57,
+    "change": 0.614857142857138,
     "stale": false,
-    "observedAt": "2026-12-08T08:11:37.553Z"
+    "observedAt": "2026-12-08T10:54:13.190Z"
   },
   "dxy": {
-    "price": 104.712,
-    "change": 0.06498222545009541,
+    "price": 104.788,
+    "change": 0.13760941860019804,
     "stale": false,
-    "observedAt": "2026-12-08T08:11:37.623Z"
+    "observedAt": "2026-12-08T10:54:13.260Z"
   },
   "nasdaq": {
     "price": 23826.035,
     "change": -1.4914965944205842,
     "stale": false,
-    "observedAt": "2026-12-08T08:11:37.691Z"
+    "observedAt": "2026-12-08T10:54:13.286Z"
   },
   "sp500": {
     "price": 7222.54,
     "change": -1.0213688507853118,
     "stale": false,
-    "observedAt": "2026-12-08T08:11:37.758Z"
+    "observedAt": "2026-12-08T10:54:13.357Z"
   },
   "kospi": {
     "price": 5328.41,
     "change": 1.9998315447727244,
     "stale": false,
-    "observedAt": "2026-12-08T08:11:37.825Z"
+    "observedAt": "2026-12-08T10:54:13.428Z"
   },
   "us10y": {
-    "price": 5.008,
+    "price": 5.018,
     "change": null,
-    "changeBp": 0.4,
+    "changeBp": 1.4,
     "source": "CNBC",
     "sourceUrl": "https://www.cnbc.com/quotes/US10Y",
-    "sourceAsOf": "3:11 AM EST",
+    "sourceAsOf": "5:53 AM EST",
     "stale": false,
-    "observedAt": "2026-12-08T08:11:38.044Z"
+    "observedAt": "2026-12-08T10:54:13.692Z"
   },
   "kr10y": {
     "price": 3.819,
     "change": null,
-    "changeBp": -7.7,
+    "changeBp": 0,
     "source": "CNBC",
     "sourceUrl": "https://www.cnbc.com/quotes/KR10Y-KR",
     "sourceAsOf": "7:18 AM GMT",
     "stale": false,
-    "observedAt": "2026-12-08T08:11:38.044Z"
+    "observedAt": "2026-12-08T10:54:13.692Z"
   },
   "jp10y": {
-    "price": 2.693,
+    "price": 2.692,
     "change": null,
-    "changeBp": 0.8,
+    "changeBp": 0.7,
     "source": "CNBC",
     "sourceUrl": "https://www.cnbc.com/quotes/JP10Y-JP",
-    "sourceAsOf": "5:11 PM JST",
+    "sourceAsOf": "7:53 PM JST",
     "stale": false,
-    "observedAt": "2026-12-08T08:11:38.044Z"
+    "observedAt": "2026-12-08T10:54:13.692Z"
   },
   "fgi": {
     "price": 32,
@@ -65,11 +65,11 @@
     "rating": "fear",
     "source": "CNN",
     "sourceUrl": "https://www.cnn.com/markets/fear-and-greed",
-    "sourceAsOf": "2026-12-08T01:00:00.000Z",
+    "sourceAsOf": "2026-12-08T10:34:01.000Z",
     "stale": false,
-    "observedAt": "2026-12-08T08:11:38.312Z"
+    "observedAt": "2026-12-08T10:54:13.884Z"
   },
-  "updatedAt": "2026. 12. 8. 17시 11분 38초",
-  "checkedAt": "2026-12-08T08:11:38.326Z",
+  "updatedAt": "2026. 12. 8. 19시 54분 13초",
+  "checkedAt": "2026-12-08T10:54:13.893Z",
   "partial": false
 }
