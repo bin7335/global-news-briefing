@@ -1,33 +1,33 @@
 {
   "fx": {
-    "price": 1329.06,
-    "change": -0.4262970593744188,
+    "price": 1328.63,
+    "change": -0.45851283011799143,
     "stale": false,
-    "observedAt": "2026-12-31T03:14:49.764Z"
+    "observedAt": "2026-12-31T03:41:54.594Z"
   },
   "dxy": {
-    "price": 106.982,
-    "change": -0.01682242990654269,
+    "price": 106.959,
+    "change": -0.03831775700934282,
     "stale": false,
-    "observedAt": "2026-12-31T03:14:49.858Z"
+    "observedAt": "2026-12-31T03:41:54.710Z"
   },
   "nasdaq": {
     "price": 24729.818,
     "change": -0.8281651046352737,
     "stale": false,
-    "observedAt": "2026-12-31T03:14:49.941Z"
+    "observedAt": "2026-12-31T03:41:54.805Z"
   },
   "sp500": {
     "price": 7331.44,
     "change": -0.8380447426082728,
     "stale": false,
-    "observedAt": "2026-12-31T03:14:50.015Z"
+    "observedAt": "2026-12-31T03:41:54.898Z"
   },
   "kospi": {
     "price": 5177.8,
     "change": -1.157596536373413,
     "stale": false,
-    "observedAt": "2026-12-31T03:14:50.092Z"
+    "observedAt": "2026-12-31T03:41:54.989Z"
   },
   "us10y": {
     "price": 5.076,
@@ -37,7 +37,7 @@
     "sourceUrl": "https://www.cnbc.com/quotes/US10Y",
     "sourceAsOf": "9:45 PM EST",
     "stale": false,
-    "observedAt": "2026-12-31T03:14:50.363Z"
+    "observedAt": "2026-12-31T03:41:55.333Z"
   },
   "kr10y": {
     "price": 3.681,
@@ -47,7 +47,7 @@
     "sourceUrl": "https://www.cnbc.com/quotes/KR10Y-KR",
     "sourceAsOf": "6:49 AM GMT",
     "stale": false,
-    "observedAt": "2026-12-31T03:14:50.363Z"
+    "observedAt": "2026-12-31T03:41:55.333Z"
   },
   "jp10y": {
     "price": 2.791,
@@ -57,7 +57,7 @@
     "sourceUrl": "https://www.cnbc.com/quotes/JP10Y-JP",
     "sourceAsOf": "3:25 AM JST",
     "stale": false,
-    "observedAt": "2026-12-31T03:14:50.363Z"
+    "observedAt": "2026-12-31T03:41:55.333Z"
   },
   "fgi": {
     "price": 44,
@@ -67,9 +67,9 @@
     "sourceUrl": "https://www.cnn.com/markets/fear-and-greed",
     "sourceAsOf": "2026-12-30T23:59:53.000Z",
     "stale": false,
-    "observedAt": "2026-12-31T03:14:50.458Z"
+    "observedAt": "2026-12-31T03:41:55.558Z"
   },
-  "updatedAt": "2026. 12. 31. 12시 14분 50초",
-  "checkedAt": "2026-12-31T03:14:50.469Z",
+  "updatedAt": "2026. 12. 31. 12시 41분 55초",
+  "checkedAt": "2026-12-31T03:41:55.572Z",
   "partial": false
 }
