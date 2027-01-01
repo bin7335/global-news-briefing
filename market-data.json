@@ -1,33 +1,33 @@
 {
   "fx": {
-    "price": 1330.31,
-    "change": 0.0007517101405691127,
+    "price": 1326.8,
+    "change": -0.2630985491994287,
     "stale": false,
-    "observedAt": "2027-01-01T03:24:07.571Z"
+    "observedAt": "2027-01-01T03:48:20.142Z"
   },
   "dxy": {
     "price": 107.447,
     "change": 0.00651526433358619,
     "stale": false,
-    "observedAt": "2027-01-01T03:24:07.641Z"
+    "observedAt": "2027-01-01T03:48:20.364Z"
   },
   "nasdaq": {
     "price": 24493.168,
     "change": -0.9569419394837351,
     "stale": false,
-    "observedAt": "2027-01-01T03:24:07.702Z"
+    "observedAt": "2027-01-01T03:48:20.468Z"
   },
   "sp500": {
     "price": 7265.61,
     "change": -0.8979136431587782,
     "stale": false,
-    "observedAt": "2027-01-01T03:24:07.761Z"
+    "observedAt": "2027-01-01T03:48:20.652Z"
   },
   "kospi": {
     "price": 5177.8,
     "change": -1.157596536373413,
     "stale": false,
-    "observedAt": "2027-01-01T03:24:07.828Z"
+    "observedAt": "2027-01-01T03:48:20.753Z"
   },
   "us10y": {
     "price": 5.2,
@@ -37,7 +37,7 @@
     "sourceUrl": "https://www.cnbc.com/quotes/US10Y",
     "sourceAsOf": "2:30 PM EST",
     "stale": false,
-    "observedAt": "2027-01-01T03:24:08.059Z"
+    "observedAt": "2027-01-01T03:48:20.984Z"
   },
   "kr10y": {
     "price": 3.665,
@@ -47,7 +47,7 @@
     "sourceUrl": "https://www.cnbc.com/quotes/KR10Y-KR",
     "sourceAsOf": "9:41 AM GMT",
     "stale": false,
-    "observedAt": "2027-01-01T03:24:08.059Z"
+    "observedAt": "2027-01-01T03:48:20.984Z"
   },
   "jp10y": {
     "price": 2.791,
@@ -57,7 +57,7 @@
     "sourceUrl": "https://www.cnbc.com/quotes/JP10Y-JP",
     "sourceAsOf": "3:25 AM JST",
     "stale": false,
-    "observedAt": "2027-01-01T03:24:08.059Z"
+    "observedAt": "2027-01-01T03:48:20.984Z"
   },
   "fgi": {
     "price": 41,
@@ -67,9 +67,9 @@
     "sourceUrl": "https://www.cnn.com/markets/fear-and-greed",
     "sourceAsOf": "2026-12-31T23:59:57.000Z",
     "stale": false,
-    "observedAt": "2027-01-01T03:24:08.248Z"
+    "observedAt": "2027-01-01T03:48:21.151Z"
   },
-  "updatedAt": "2027. 1. 1. 12시 24분 8초",
-  "checkedAt": "2027-01-01T03:24:08.262Z",
+  "updatedAt": "2027. 1. 1. 12시 48분 21초",
+  "checkedAt": "2027-01-01T03:48:21.164Z",
   "partial": false
 }
